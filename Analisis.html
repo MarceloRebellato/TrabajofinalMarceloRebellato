@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario de inscripción a taller educativo</title>
+<style>
+    .inicio {text-align: center;}
+</style>
+</head>
+<body style="background-color: #00FF00;">
+
+<!-- Título del formulario -->
+<h1>Análisis del juego</h1>
+
+<!-- Inicio del formulario -->
+<form action="#" method="post">
+
+<!-- Campo de texto: Nombre -->
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" required><br><br>
+<!-- 'label' describe el campo, 'input' recoge el texto -->
+
+<!-- Campo de texto: Apellido -->
+<label for="apellido">Apellido:</label>
+<input type="text" id="apellido" name="apellido" required><br><br>
+<!-- 'label' describe el campo, 'input' recoge el texto -->
+
+<!-- Campo de texto: Celular -->
+<label for="Grupo">Grupo:</label>
+<input type="text" id="Grupo" name="grupo"><br><br>
+<!-- 'label' describe el campo, 'input' recoge el texto -->
+
+<!-- Campo de fecha -->
+<label for="fecha">Fecha de entrega:</label>
+<input type="date" id="fecha" name="fecha"><br><br>
+
+
+
+<!-- Campo de texto: Correo electrónico -->
+<label for="email">Correo electrónico:</label>
+<input type="email" id="email" name="email"><br><br>
+<!-- type="email" valida que sea un correo -->
+
+<!-- Radio buttons: Institución -->
+<p>Institución:</p>
+<input type="radio" id="utu" name="utu" value="utu">
+<label for="Escuela Técnica Canelones">Escuela Técnica Canelones</label>
+<br>
+
+<input type="radio" id="liceo" name="liceo" value="liceo">
+<label for="Liceo">Liceo 2 Canelones</label><br>
+
+<!-- Solo se puede elegir una opción porque tienen el mismo 'name' -->
+
+<!-- Radio buttons: Turno -->
+<p>Turno:</p>
+<input type="radio" id="matutino" name="turno" value="Matutino">
+<label for="matutino">Matutino</label>
+<br>
+
+<input type="radio" id="vespertino" name="turno" value="vespertino">
+<label for="vespertino">vespertino</label><br>
+
+<input type="radio" id="nocturno" name="turno" value="nocturno">
+<label for="nocturno">nocturno</label><br><br>
+<!-- Solo se puede elegir una opción porque tienen el mismo 'name' -->
+
+<!-- Campo de texto: Nombre -->
+<label for="nombre">Nombre del juego:</label>
+<input type="text" id="nombrejuego" name="nombrejuego" required><br><br>
+<!-- 'label' describe el campo, 'input' recoge el texto -->
+
+<!-- Campo de texto: Nombre -->
+<label for="nombre">Texto de acierto:</label>
+<input type="text" id="acierto" name="acierto" required><br><br>
+<!-- 'label' describe el campo, 'input' recoge el texto -->
+
+<h4>Textos de ayuda para cuando no acertamos (Mayor / Menor):</h4>
+<textarea name = "Mensaje" rows= "10" cols= "30"></textarea><br><br>
+
+
+<!-- Lista desplegable: Pregunta 1 -->
+<label for="Pregunta_1">Cantidad de intentos propuestos:</label>
+<select id="intentos" name="intentos" required>
+<option value="" disabled selected>-- Intentos --</option>
+<option value="opcion_1">1</option>
+<option value="opcion_2">2</option>
+<option value="opcion_3">3</option>
+<option value="opcion_4">4</option>
+<option value="opcion_5">5</option>
+</select><br><br>
+<!-- 'select' crea un menú desplegable, cada 'option' es una opción -->
+
+<!-- Casillas de verificación: Pregunta 2 -->
+<p>Áreas Curriculares para preguntas</p>
+<input type="checkbox" id="op1" name="unidad" value="Matemática">
+<label for="op1">Matemática</label><br>
+
+<input type="checkbox" id="op2" name="unidad" value="Comunicación:">
+<label for="op2">Comunicación:</label><br>
+
+<input type="checkbox" id="op3" name="unidad" value="Inglés">
+<label for="op3">Inglés</label><br>
+
+<input type="checkbox" id="op4" name="unidad" value="Arte y Cultura">
+<label for="op4">Arte y Cultura</label><br>
+
+<input type="checkbox" id="op5" name="unidad" value="Ciencias Sociales">
+<label for="op4">Ciencias Sociales</label><br>
+
+<input type="checkbox" id="op6" name="unidad" value="Desarrollo Personal, Ciudadanía y Cívica">
+<label for="op4">Desarrollo Personal, Ciudadanía y Cívica</label><br>
+
+<input type="checkbox" id="op7" name="unidad" value="Educación Física">
+<label for="op4">Educación Física</label><br><br>
+
+<!-- Puedes marcar más de una porque tienen el mismo 'name' pero son independientes -->
+
+<!-- Campo de texto: Pregunta 3 -->
+<label for="variables">Cantidad de variables que cree necesitar:</label>
+<input type="text" id="variable" name="Variables" required><br><br>
+<!-- 'label' describe el campo, 'input' recoge el texto -->
+
+<h4>Nombre y descripción de las variables a utilizar</h4>
+<textarea name = "variables" rows= "15" cols= "50"></textarea><br><br>
+
+<h4>Realizar un pseudocódigo del juego a realizar, pueden utilizar herramientas como "PseInt"</h4>
+<textarea name = "pseudocodigo" rows= "15" cols= "50"></textarea><br><br>
+
+<h4>Realizar la estructura básica de html incluyendo etiqueta para reconocer el lenguaje javascript</h4>
+<textarea name = "html" rows= "15" cols= "50"></textarea><br><br>
+
+<!-- Botón de reset -->
+<button type="reset">Borrar</button>
+<!-- Borra todos los datos del formulario al servidor -->
+
+<!-- Botón de envío -->
+<button type="submit">Enviar</button>
+<!-- Envía todos los datos del formulario al servidor -->
+
+<h5>Importante: Todas las respuestas del análisis pueden tener modificaciones cuando se realice el código del juego, pero debe existir una coherencia mínima.</h5><br><br>
+
+<div class="inicio">
+    <a class="inicio" href="index.html">Inicio</a>
+</div>
+</form>
+    <footer>
+        <p>&copy; 2025 Juan Marcelo Rebellato Peña</p>
+    </footer>
+</body>
+</html>
